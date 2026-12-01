@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-11-30T13:08:19.488185+00:00",
-  "total_found": 15,
+  "generated_at": "2026-12-01T14:01:22.832940+00:00",
+  "total_found": 16,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "category": "Software Development",
+      "location": "Worldwide",
+      "salary": "$3.5k–$5k/month",
+      "job_type": "contract",
+      "publication_date": "2026-11-29T18:56:57",
+      "application_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Produktspezialist:in (German-speaking)",
       "company": "Creative Force ",
