@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-03T14:02:46.555358+00:00",
-  "total_found": 15,
+  "generated_at": "2026-12-04T13:14:16.355150+00:00",
+  "total_found": 16,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "category": "Writing",
+      "location": "Worldwide",
+      "salary": "$20k -$35k",
+      "job_type": "freelance",
+      "publication_date": "2026-12-02T20:02:27",
+      "application_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Full-Stack Developer",
       "company": "Fluence International, Inc.",
