@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-05T12:55:37.596919+00:00",
-  "total_found": 15,
+  "generated_at": "2026-12-06T12:53:22.100766+00:00",
+  "total_found": 14,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Freelance Writer",
+      "company": "IAPWE",
+      "category": "Writing",
+      "location": "Worldwide",
+      "salary": "$50-$75 /hour",
+      "job_type": "freelance",
+      "publication_date": "2026-12-04T16:53:08",
+      "application_url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Freelance Copywriter",
       "company": "Coalition Technologies ",
@@ -168,32 +181,6 @@
       "job_type": "full_time",
       "publication_date": "2026-11-07T01:10:55",
       "application_url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "category": "Customer Service",
-      "location": "USA",
-      "salary": "$25k - $35k",
-      "job_type": "full_time",
-      "publication_date": "2026-11-06T08:51:01",
-      "application_url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "category": "All Others",
-      "location": "USA",
-      "salary": "$14/hour",
-      "job_type": "part_time",
-      "publication_date": "2026-11-04T13:39:06",
-      "application_url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
