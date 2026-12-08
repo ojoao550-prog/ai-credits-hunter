@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-07T13:09:14.254227+00:00",
-  "total_found": 14,
+  "generated_at": "2026-12-08T13:11:43.805296+00:00",
+  "total_found": 15,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "category": "Information Technology",
+      "location": "Worldwide",
+      "salary": "Not informed",
+      "job_type": "full_time",
+      "publication_date": "2026-12-07T01:10:52",
+      "application_url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "US Remote Patient Care Advocate (Customer Service)",
       "company": "VXI Global Solutions",
