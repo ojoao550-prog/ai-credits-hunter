@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-09T13:27:31.117062+00:00",
-  "total_found": 13,
+  "generated_at": "2026-12-10T13:39:40.783983+00:00",
+  "total_found": 14,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "category": "Sales",
+      "location": "Worldwide",
+      "salary": "OTE $25k - $35k",
+      "job_type": "full_time",
+      "publication_date": "2026-12-08T21:48:02",
+      "application_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Tier III Service Desk Engineer",
       "company": "Unio Digital",
