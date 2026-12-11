@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T13:39:40.783983+00:00",
-  "total_found": 14,
+  "generated_at": "2026-12-11T13:26:50.731051+00:00",
+  "total_found": 13,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -155,19 +155,6 @@
       "job_type": "full_time",
       "publication_date": "2026-11-11T18:39:59",
       "application_url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Customer Service Representative",
-      "company": "ShyftOff",
-      "category": "Customer Service",
-      "location": "USA",
-      "salary": "$14 - $20/hour",
-      "job_type": "contract",
-      "publication_date": "2026-11-11T09:11:58",
-      "application_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
