@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-11T13:26:50.731051+00:00",
-  "total_found": 13,
+  "generated_at": "2026-12-12T13:08:12.973268+00:00",
+  "total_found": 12,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "category": "Customer Service",
+      "location": "USA",
+      "salary": "$14 - $20/hour",
+      "job_type": "contract",
+      "publication_date": "2026-12-11T00:45:48",
+      "application_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Inside Sales Contractor",
       "company": "Credit Wellness, LLC",
@@ -134,19 +147,6 @@
       "verified_for_brazil": false
     },
     {
-      "title": "Remote Office Assistant",
-      "company": "Coalition Technologies ",
-      "category": "Marketing",
-      "location": "Worldwide",
-      "salary": "$35,3k- $52k",
-      "job_type": "full_time",
-      "publication_date": "2026-11-11T20:17:48",
-      "application_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
       "category": "Data and Analytics",
@@ -155,19 +155,6 @@
       "job_type": "full_time",
       "publication_date": "2026-11-11T18:39:59",
       "application_url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "category": "Software Development",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "salary": "Not informed",
-      "job_type": "full_time",
-      "publication_date": "2026-11-10T14:25:05",
-      "application_url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
