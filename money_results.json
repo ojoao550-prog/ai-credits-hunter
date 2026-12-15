@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:49:39.147702+00:00",
-  "total_found": 12,
+  "generated_at": "2026-12-15T13:30:40.520441+00:00",
+  "total_found": 11,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -142,19 +142,6 @@
       "job_type": "part_time",
       "publication_date": "2026-11-19T14:58:42",
       "application_url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "category": "Software Development",
-      "location": "USA, Canada, USA timezones",
-      "salary": "$170k - $200k",
-      "job_type": "full_time",
-      "publication_date": "2026-11-14T20:33:53",
-      "application_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
