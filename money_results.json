@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-15T13:30:40.520441+00:00",
-  "total_found": 11,
+  "generated_at": "2026-12-16T12:46:47.423535+00:00",
+  "total_found": 12,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "category": "Software Development",
+      "location": "USA, Canada, USA timezones",
+      "salary": "$170k - $200k",
+      "job_type": "full_time",
+      "publication_date": "2026-12-14T20:34:41",
+      "application_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
