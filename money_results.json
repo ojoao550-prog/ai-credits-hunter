@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-17T12:43:51.299610+00:00",
-  "total_found": 12,
+  "generated_at": "2026-12-18T12:44:14.375351+00:00",
+  "total_found": 13,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "category": "Finance",
+      "location": "USA",
+      "salary": "$75k - $95k",
+      "job_type": "full_time",
+      "publication_date": "2026-12-17T08:53:56",
+      "application_url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Tech Lead Full-Stack Rails Engineer",
       "company": "Mitre Media",

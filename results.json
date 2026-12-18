@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:43:50.694822+00:00",
+  "generated_at": "2026-12-18T12:44:14.004026+00:00",
   "total_found": 59,
   "opportunities": [
     {
@@ -59,6 +59,14 @@
       "created_at": "2026-03-16T20:52:48Z"
     },
     {
+      "title": "GoOnlineTools API – Intelligence API (100 Free Credits, Startup Perks)",
+      "url": "https://news.ycombinator.com/item?id=44159526",
+      "score": 3,
+      "source": "Hacker News",
+      "points": 2,
+      "created_at": "2025-06-02T15:01:18Z"
+    },
+    {
       "title": "Startup API credits for teams testing AI workflows",
       "url": "https://wisgate.ai/startup-credits",
       "score": 3,
@@ -81,6 +89,14 @@
       "source": "Hacker News",
       "points": 1,
       "created_at": "2022-11-17T18:53:22Z"
+    },
+    {
+      "title": "Show HN: Is Anyrouter.top Legit? Testing Free Claude API Credits for Developers",
+      "url": "https://medium.com/@adityb/anyrouter-top-free-claude-api-review-706c5da2d122",
+      "score": 3,
+      "source": "Hacker News",
+      "points": 1,
+      "created_at": "2025-07-12T14:08:56Z"
     },
     {
       "title": "Show HN: TensorDock Core GPU Cloud – GPU servers from $0.29/hr",
@@ -283,6 +299,14 @@
       "created_at": "2016-07-19T19:11:58Z"
     },
     {
+      "title": "Show HN: OpenAI API Token Tracker – Stop Overpaying for Tokens",
+      "url": "https://github.com/limonene213u/openai-token-tracker",
+      "score": 2,
+      "source": "Hacker News",
+      "points": 1,
+      "created_at": "2025-02-14T17:27:39Z"
+    },
+    {
       "title": "Launch HN: ParaQuery (YC X25) – GPU Accelerated Spark/SQL",
       "url": "https://news.ycombinator.com/item?id=43964505",
       "score": 1,
@@ -297,14 +321,6 @@
       "source": "Hacker News",
       "points": 123,
       "created_at": "2023-02-28T17:14:59Z"
-    },
-    {
-      "title": "Show HN: Smooth – Faster, cheaper browser agent API",
-      "url": "https://www.smooth.sh/",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 54,
-      "created_at": "2025-08-26T15:05:02Z"
     },
     {
       "title": "Show HN: Tea protocol, our $250K open-source grant",
@@ -329,14 +345,6 @@
       "source": "Hacker News",
       "points": 16,
       "created_at": "2023-09-14T14:29:44Z"
-    },
-    {
-      "title": "Show HN: Llmswap – Python package to reduce LLM API costs by 50-90% with caching",
-      "url": "https://pypi.org/project/llmswap",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 12,
-      "created_at": "2025-08-10T16:16:59Z"
     },
     {
       "title": "Ask HN: Did anyone here manage to get approved for 8 GPUs on AWS?",
@@ -379,30 +387,6 @@
       "created_at": "2026-12-17T03:06:26Z"
     },
     {
-      "title": "Ask HN: What's the most interesting free API you've discovered?",
-      "url": "https://news.ycombinator.com/item?id=45558131",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 4,
-      "created_at": "2025-10-12T13:33:35Z"
-    },
-    {
-      "title": "Now you can send tokens instead of money",
-      "url": "https://news.ycombinator.com/item?id=48661232",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 4,
-      "created_at": "2026-06-24T15:14:51Z"
-    },
-    {
-      "title": "Show HN: We solved our own problem and pivoted to the solution w Google API",
-      "url": "https://www.leadsnappr.com/",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 3,
-      "created_at": "2024-05-11T17:50:36Z"
-    },
-    {
       "title": "Show HN: Free Trial OpenAI Sora2 AI Video Generator – No Invite Code Required",
       "url": "https://aisora2.co",
       "score": 1,
@@ -427,6 +411,14 @@
       "created_at": "2025-07-31T11:28:25Z"
     },
     {
+      "title": "Show HN: Finqual – Free SEC-based API for fundamentals, insider and 13F data",
+      "url": "https://finqual.app/",
+      "score": 1,
+      "source": "Hacker News",
+      "points": 2,
+      "created_at": "2026-03-03T23:51:23Z"
+    },
+    {
       "title": "Show HN: APIsec MCP Audit – Audit what your AI agents can access",
       "url": "https://github.com/apisec-inc/mcp-audit",
       "score": 1,
@@ -449,6 +441,14 @@
       "source": "Hacker News",
       "points": 1,
       "created_at": "2025-11-27T04:02:55Z"
+    },
+    {
+      "title": "Show HN: Hera API – Text-to-Motion-Graphics Engine",
+      "url": "https://docs.hera.video/api-reference/introduction",
+      "score": 1,
+      "source": "Hacker News",
+      "points": 1,
+      "created_at": "2025-12-16T13:24:30Z"
     },
     {
       "title": "UpGuard Research: 1 in 5 Developers Grant Vibe Coding Tools Unrestricted Access",
