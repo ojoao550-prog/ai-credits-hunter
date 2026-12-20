@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-19T12:38:35.537527+00:00",
-  "total_found": 13,
+  "generated_at": "2026-12-20T12:41:48.120091+00:00",
+  "total_found": 14,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
+    {
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "category": "Software Development",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "salary": "Not informed",
+      "job_type": "full_time",
+      "publication_date": "2026-12-18T17:17:18",
+      "application_url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "source": "Remotive",
+      "remote": true,
+      "verified_for_brazil": false
+    },
     {
       "title": "Relentlessly Curious Payments Operations Specialist",
       "company": "YNAB",
