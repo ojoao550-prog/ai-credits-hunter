@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:41:48.120091+00:00",
-  "total_found": 14,
+  "generated_at": "2026-12-21T12:51:44.107690+00:00",
+  "total_found": 13,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -168,19 +168,6 @@
       "job_type": "contract",
       "publication_date": "2026-11-24T10:31:32",
       "application_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "category": "All Others",
-      "location": "USA",
-      "salary": "$14/hour",
-      "job_type": "part_time",
-      "publication_date": "2026-11-19T14:58:42",
-      "application_url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
