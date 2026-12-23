@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T12:49:57.533427+00:00",
-  "total_found": 13,
+  "generated_at": "2026-12-23T18:51:09.906447+00:00",
+  "total_found": 12,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -142,19 +142,6 @@
       "job_type": "contract",
       "publication_date": "2026-11-29T18:56:57",
       "application_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Produktspezialist:in (German-speaking)",
-      "company": "Creative Force ",
-      "category": "Customer Service",
-      "location": "Europe, EMEA, Germany, European timezones",
-      "salary": "Not informed",
-      "job_type": "full_time",
-      "publication_date": "2026-11-25T11:26:35",
-      "application_url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
