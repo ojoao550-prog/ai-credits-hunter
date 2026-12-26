@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:32:50.716009+00:00",
-  "total_found": 12,
+  "generated_at": "2026-12-26T17:30:59.105016+00:00",
+  "total_found": 11,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -142,19 +142,6 @@
       "job_type": "contract",
       "publication_date": "2026-11-29T18:56:57",
       "application_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "category": "Software Development",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "salary": "$57K - $67K",
-      "job_type": "contract",
-      "publication_date": "2026-11-24T10:31:32",
-      "application_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
