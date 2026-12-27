@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:30:58.576828+00:00",
-  "total_found": 59,
+  "generated_at": "2026-12-27T17:54:41.148430+00:00",
+  "total_found": 58,
   "opportunities": [
     {
       "title": "Free credits for AI tokens, GPUs and Agentic tools",
@@ -465,14 +465,6 @@
       "source": "Hacker News",
       "points": 1,
       "created_at": "2026-03-10T23:49:41Z"
-    },
-    {
-      "title": "Pyper SDK – Python SDK for AI agents that guides users to fix missing API keys",
-      "url": "https://news.ycombinator.com/item?id=44073511",
-      "score": 1,
-      "source": "Hacker News",
-      "points": 1,
-      "created_at": "2025-05-23T15:00:33Z"
     }
   ]
 }
