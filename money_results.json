@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:13:40.320478+00:00",
-  "total_found": 10,
+  "generated_at": "2026-12-31T19:40:36.546342+00:00",
+  "total_found": 9,
   "notice": "Listings are not guaranteed to accept Brazilian applicants. Check eligibility, payment terms and legitimacy before applying.",
   "opportunities": [
     {
@@ -116,19 +116,6 @@
       "job_type": "freelance",
       "publication_date": "2026-12-02T20:02:27",
       "application_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "Remotive",
-      "remote": true,
-      "verified_for_brazil": false
-    },
-    {
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "category": "Software Development",
-      "location": "Worldwide",
-      "salary": "$3.5k–$5k/month",
-      "job_type": "contract",
-      "publication_date": "2026-11-29T18:56:57",
-      "application_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "source": "Remotive",
       "remote": true,
       "verified_for_brazil": false
